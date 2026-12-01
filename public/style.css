@@ -6122,7 +6122,6 @@ body.dark-mode .cancel-btn:hover {
   transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   overflow: hidden;
-  text-align: justify;
 }
 
 .experience-card::before {
@@ -6328,8 +6327,9 @@ body.dark-mode .cancel-btn:hover {
 .experience-description p {
   font-size: 1rem;
   line-height: 1.7;
-  color: #4a5568;
+  color: #27088c;
   margin: 0;
+  text-align: justify;
 }
 
 .experience-skills {
