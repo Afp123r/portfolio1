@@ -3768,7 +3768,7 @@ body.dark-mode header.header-scrolled {
 }
 
 .hero-container h1 .auto-type {
-  background: linear-gradient(45deg, #fff, #f0f0f0);
+  background: linear-gradient(45deg, #2d2828, #2d2828);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
