@@ -3751,7 +3751,7 @@ body.dark-mode header.header-scrolled {
 
 .hero-container .up {
   font-size: clamp(2.5rem, 6vw, 3.5rem);
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(58, 56, 65, 0.9);
   font-family: 'Inter', sans-serif;
   font-weight: 300;
   margin-bottom: 0.5rem;
