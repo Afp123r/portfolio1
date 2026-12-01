@@ -1704,9 +1704,10 @@ export default function Home() {
             </div>
 
             <div className="info-details">
-              <h4>Alternative Email</h4>
-              <p><a href="mailto:henryhq22@gmail.com">henryhq22@gmail.com</a></p>
+               <h4>Alternative Email</h4>
+               <p><a href="mailto:henryhq22@gmail.com">henryhq22@gmail.com</a></p>
             </div>
+          </div>
 
             <div className="info-card">
               <div className="info-icon">
