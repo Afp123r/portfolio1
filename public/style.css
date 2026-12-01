@@ -4049,6 +4049,7 @@ body.dark-mode header.header-scrolled {
   margin-bottom: 20px;
   font-weight: 400;
   white-space: pre-line;
+  text-align: justify;
 }
 
 .text h2 {
